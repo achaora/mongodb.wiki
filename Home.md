@@ -1,11 +1,11 @@
-# Assessment of Distributed MongoDB Using Researchers Publication Data
+# Assessment of Distributed MongoDB Using Medicare Suppliers Data
 
 
 
 
-This report outlines the work and outcome of a project on implementing a scalable distributed MongoDB for storing publication data for a set of researchers.
+This report outlines the work and outcome of a project on implementing a scalable distributed MongoDB for storing Medicare Suppliers data form...
  
-Performance comparisons for searches on the data are conducted to establish efficiencies that may be gained through either modifying the search algorithms used or the data model applied.
+Performance comparisons for searches on the data are conducted to establish efficiencies that may be gained through either modifying the search algorithms used or the data model employed.
  
 Search algorithm comparisons include results obtained when using MongoDB’s map-reduce functionality. An implementation of MongoDB in a sharded environment is employed in the assessment, and a comparison is made with an approach where vertical scaling is used. Graphs plotting the outcomes will show what thresholds, if any,  would indicate the favorability of one approach over another under given resource constraints and varied data-set sizes.
  
