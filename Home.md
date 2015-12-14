@@ -48,7 +48,7 @@ Aggregate Query
 
 MapReduce Query
 
-var mapFunction = function() {
+    var mapFunction = function() {
 
 			var key = this.nppes_provider_state;
 			var value = {
@@ -60,7 +60,7 @@ var mapFunction = function() {
                    };
 
 
-var reduceFunction = function(keyState, countStVals) {
+    var reduceFunction = function(keyState, countStVals) {
 		    	reduceVal = {count: 0, claim: 0, payment: 0};	
 			
 			for (var provider = 0; provider < countStVals.length; provider++) {
@@ -82,7 +82,7 @@ var finalizeFunction = function(keyState, reduceVal) {
                    };
 
 
-db.supplier.mapReduce( mapFunction,
+    db.supplier.mapReduce( mapFunction,
                      reduceFunction,
                      {
                        out: { merge: "map_reduce_suppliers_states" },
