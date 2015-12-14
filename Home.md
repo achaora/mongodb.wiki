@@ -32,7 +32,9 @@ For larger datasets beyond particular thresholds, distributed MongoDB databases 
  
 ##Appendix   
 Queries at the basis of the performance scripts:
-Aggregate Query
+
+Aggregate Query:
+
     db.supplier.aggregate(
 	[
 	 {
@@ -46,7 +48,7 @@ Aggregate Query
 	]
       )
 
-MapReduce Query
+MapReduce Query:
 
     var mapFunction = function() {
 
