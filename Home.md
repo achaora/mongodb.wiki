@@ -3,11 +3,11 @@
 This report outlines the work and outcomes of an assessment on the performance of a scalable distributed MongoDB database. The control in the assessment was established through running the same performance tests run on the distributed environment, on a standalone MongoDB database configured in a similar query-router and database server set-up. National data, from Data.gov, on healthcare suppliers and Medicare reimbursements was used for the assessment. FutureSystems’ infrastructure as a service environment was employed for provisioning the necessary server virtual machines (VMs). A GitHub repository with instructions and the code referenced in this report is accessible here. 
 ##Motivation##
 The assessment sought to establish if use of a distributed database yields performance gains beyond those that are attainable through a standalone set-up. A second assessment was for comparison of the performance of a standard Aggregate Query versa a MapReduce Query yielding similar outputs. 
-##Method##    
+##Method    
 ###Environment Setup###
 Two environments were set up: A query-router (mongos) accessing a standalone MongoDB database server; and the same query-router accessing a distributed (sharded) MongoDB server environment. Use of a query-router, while not required for the standalone set-up, was introduced in the control to balance out any lag in query performance that could be attributed to network connectivity between the router VM and the server VMs housing the data. Fig 1.1 below shows a schematic of the setups, with detailed how-to information available in the ‘Instructions’ section of the associated project-GitHub repository.     
  Figure 1.1
-###Performance Evaluation### 
+###Performance Evaluation 
 The steps for evaluating the performance involved chunking and iteratively importing the suppliers-Medicare reimbursements data, while running performance tests on the environments, for the collection of metrics at different dataset sizes. At the core of the performance tests were timed queries (appended) for cycling through data on all healthcare providers in the US that submitted Medicare claims in 2012, and establishing the average Medicare claim-amount made per state in dollar terms, and the average reimbursement paid out per state through the federal program. The scripts ran three query runs for each execution, and calculated the average result of the runs before writing it to a collection in the database queried, and to a text file in the folder containing the programs.
 The query runs were timed and constituted of standard Aggregate Queries on MongoDB and a query using MongoDB’s MapReduce functionality. While query-execution time can be read more accurately from system collections for aggregate queries, no similar support is provided for MapReduce queries. To make the timing method uniform across the two environments, server timestamps for before and after query-execution were therefore utilized for determining the durations of the runs.  
 Comparisons of performance results were then conducted, and the results made available below.
@@ -25,7 +25,7 @@ The better performance of the aggregate query on standalone versa distributed at
 ##Conclusion##
 For larger datasets beyond particular thresholds, distributed MongoDB databases perform better on aggregate queries than databases on standalone machines. MapReduce queries are slower in execution time than standard aggregate queries, but they may yield results for dataset sizes where standard aggregate queries fail.  
  
-##Appendix##   
+##Appendix   
 Queries at the basis of the performance scripts:
 Aggregate Query
  db.supplier.aggregate(
