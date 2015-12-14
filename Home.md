@@ -18,7 +18,7 @@ The Python programming language was used for development of the programs for chu
 Fig 1.2 below shows a plot of the results.
 
 [Results Diagram](https://docs.google.com/drawings/d/1aqQUjHwY3v07xqbMGXJc2uF3Sesu3Bi4wvFxCnScE7I/edit)
- Figure 1.2
+Figure 1.2
  
 Findings of note were as follows:
 •	The MapReduce query increasingly performed slower than the aggregate query run on either standalone or distributed environments
