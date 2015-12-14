@@ -6,6 +6,7 @@ The assessment sought to establish if use of a distributed database yields perfo
 ##Method    
 ###Environment Setup###
 Two environments were set up: A query-router (mongos) accessing a standalone MongoDB database server; and the same query-router accessing a distributed (sharded) MongoDB server environment. Use of a query-router, while not required for the standalone set-up, was introduced in the control to balance out any lag in query performance that could be attributed to network connectivity between the router VM and the server VMs housing the data. Fig 1.1 below shows a schematic of the setups, with detailed how-to information available in the ‘Instructions’ section of the associated project-GitHub repository. 
+
 [Setup Diagram](https://docs.google.com/drawings/d/1aqQUjHwY3v07xqbMGXJc2uF3Sesu3Bi4wvFxCnScE7I/edit)   
  Figure 1.1
 ###Performance Evaluation 
@@ -15,7 +16,8 @@ Comparisons of performance results were then conducted, and the results made ava
 The Python programming language was used for development of the programs for chunking, importing and running performance tests on the setups. The scripts, configuration files and instructions on how to use them are accessible through the project-GitHub repository.  
 ##Results##
 Fig 1.2 below shows a plot of the results.
-[[Results Diagram]](https://docs.google.com/drawings/d/1aqQUjHwY3v07xqbMGXJc2uF3Sesu3Bi4wvFxCnScE7I/edit)
+
+[Results Diagram](https://docs.google.com/drawings/d/1aqQUjHwY3v07xqbMGXJc2uF3Sesu3Bi4wvFxCnScE7I/edit)
  Figure 1.2 
 Findings of note were as follows:
 •	The MapReduce query increasingly performed slower than the aggregate query run on either standalone or distributed environments
