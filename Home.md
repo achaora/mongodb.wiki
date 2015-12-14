@@ -6,7 +6,7 @@ The assessment sought to establish if use of a distributed database yields perfo
 ##Method    
 ###Environment Setup###
 Two environments were set up: A query-router (mongos) accessing a standalone MongoDB database server; and the same query-router accessing a distributed (sharded) MongoDB server environment. Use of a query-router, while not required for the standalone set-up, was introduced in the control to balance out any lag in query performance that could be attributed to network connectivity between the router VM and the server VMs housing the data. Fig 1.1 below shows a schematic of the setups, with detailed how-to information available in the ‘Instructions’ section of the associated project-GitHub repository. 
-[[Setup Diagram]](https://docs.google.com/drawings/d/1aqQUjHwY3v07xqbMGXJc2uF3Sesu3Bi4wvFxCnScE7I/edit)   
+[Setup Diagram](https://docs.google.com/drawings/d/1aqQUjHwY3v07xqbMGXJc2uF3Sesu3Bi4wvFxCnScE7I/edit)   
  Figure 1.1
 ###Performance Evaluation 
 The steps for evaluating the performance involved chunking and iteratively importing the suppliers-Medicare reimbursements data, while running performance tests on the environments, for the collection of metrics at different dataset sizes. At the core of the performance tests were timed queries (appended) for cycling through data on all healthcare providers in the US that submitted Medicare claims in 2012, and establishing the average Medicare claim-amount made per state in dollar terms, and the average reimbursement paid out per state through the federal program. The scripts ran three query runs for each execution, and calculated the average result of the runs before writing it to a collection in the database queried, and to a text file in the folder containing the programs.
