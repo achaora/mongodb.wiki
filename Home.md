@@ -33,7 +33,7 @@ For larger datasets beyond particular thresholds, distributed MongoDB databases 
 ##Appendix   
 Queries at the basis of the performance scripts:
 Aggregate Query
- db.supplier.aggregate(
+    db.supplier.aggregate(
 	[
 	 {
 	  $group: 
@@ -72,7 +72,7 @@ MapReduce Query
                        	return reduceVal;
                    };
 
-var finalizeFunction = function(keyState, reduceVal) {
+    var finalizeFunction = function(keyState, reduceVal) {
 		    	reduceVal.avg = {
 					  claim: reduceVal.claim/reduceVal.count,
  					  payment: reduceVal.payment/reduceVal.count
