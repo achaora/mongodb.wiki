@@ -52,7 +52,7 @@ The better performance of the aggregate query on standalone versa distributed at
 For larger datasets, distributed MongoDB databases perform better on aggregate queries than databases on standalone machines. MapReduce queries are slower in execution time than standard aggregate queries, but they may continue to return results for dataset sizes where standard aggregate queries fail due to RAM constraints.  
  
 ##Appendix   
-###Queries at the basis of the performance scripts:
+####Queries at the basis of the performance scripts:
 
 Aggregate Query:
 
@@ -113,6 +113,6 @@ MapReduce Query:
                      }
                    )
 
-###Processing Screenshots
+####Processing Screenshots
 
 [performance_tester.py executing performance tests](https://docs.google.com/drawings/d/1YsKWte91rCwXmUEZ7Fb_O_NrrPXVaaAyWSESDdL7QtE/edit?usp=sharing)
