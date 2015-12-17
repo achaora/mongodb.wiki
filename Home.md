@@ -30,6 +30,7 @@ Fig 1.2 and Table1.1 show the results.
  Table 1.1
  
 Findings of note were as follows:
+
 •	The MapReduce query increasingly performed slower than the aggregate query on either standalone or distributed environments. The rate at which the increase occurred nevertheless generally decreased with the size of the dataset, with an order of magnitude in this decrease observed beyond 1,830,212 documents.
 
 •	The aggregate query on the standalone VM performed better than on the distributed environment at the lower dataset sizes of 915,039 and 1,830,212 documents.
