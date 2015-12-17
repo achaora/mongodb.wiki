@@ -102,3 +102,7 @@ MapReduce Query:
                        finalize: finalizeFunction
                      }
                    )
+
+Processing Screenshots
+
+[performance_tester.py executing performance tests](https://docs.google.com/drawings/d/1YsKWte91rCwXmUEZ7Fb_O_NrrPXVaaAyWSESDdL7QtE/edit?usp=sharing)
