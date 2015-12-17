@@ -3,7 +3,9 @@
 This report assesses the performance of a scalable distributed MongoDB database. The assessment includes running the same performance tests on a distributed environment and a standalone MongoDB database configured in a similar query-router and a database server set-up. National data, from Data.gov, on healthcare suppliers and Medicare reimbursements was used for the assessment. FutureSystems’ infrastructure as a service environment was employed for provisioning the necessary server virtual machines (VMs). A GitHub repository with instructions and the code referenced in this report <sup>1</sup>[is accessible here](../). 
 ##Motivation##
 The assessment had two goals:
-a.	establish if use of a distributed database yields performance gains beyond those that are attainable through a standalone set-up. 
+
+a.	establish if use of a distributed database yields performance gains beyond those that are attainable through a standalone set-up.
+ 
 b.	compare the performance of a standard Aggregate Query versa a MapReduce Query. 
 
 ##Method    
