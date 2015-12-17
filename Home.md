@@ -43,6 +43,7 @@ Findings of note were as follows:
 
 ##Discussion##
 The MapReduce query performing increasingly slower than the aggregate query on both environments, can be explained by it needing to write to temporary storage on disk in the map step. MongoDB adds an extra collection to the database for this processing. As the dataset grows larger, more data has to be written and read from disk, which would explain the lower performance in comparison to in-memory calculations. In theory, beyond the limits of the size of the dataset used for this evaluation, the aggregate queries will fail to yield results when the limits of the VMs’ random access memory (RAM) are reached. The MapReduce query may still function at that stage, due to its operation of writing and reading intermediary calculations to and from disk.
+
 The better performance of the aggregate query on standalone versa distributed at the lower dataset sizes of 915,039 and 1,830,212 documents can be explained in that the distributed setup probably incurs overheads in the querying of data distributed across shards. As the size of the dataset increases, the gains of using resources on three VMs as opposed to one appear to kick in, resulting in better performance of the distributed environment.
 
 ##Conclusion##
