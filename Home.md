@@ -4,9 +4,9 @@ This report assesses the performance of a scalable distributed MongoDB database.
 ##Motivation##
 The assessment had two goals:
 
- a. establish if use of a distributed database yields performance gains beyond those that are attainable through a standalone set-up.
+  a. establish if use of a distributed database yields performance gains beyond those that are attainable through a standalone set-up.
  
- b. compare the performance of a standard Aggregate Query versa a MapReduce Query. 
+  b. compare the performance of a standard Aggregate Query versa a MapReduce Query. 
 
 ##Method    
 ###Infrastructure Setup###
