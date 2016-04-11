@@ -1,6 +1,6 @@
 #Assessment of Distributed MongoDB Using Medicare Suppliers Data#
 ##Introduction##
-This report outlines work on an evaluation of the performance of a scalable distributed MongoDB database. The assessment entails running performance tests on a distributed MongoDB database environment, and on a standalone MongoDB database. Both environments are configured in a similar query-router and a database server set-up. National data, from Data.gov, on healthcare suppliers and Medicare reimbursements was used for the assessment. FutureSystems’ infrastructure as a service environment was employed for provisioning the necessary server virtual machines (VMs). A GitHub repository with instructions and the code referenced in this report <sup>1</sup>[is accessible here](../). 
+This report outlines work on an evaluation of the performance of a scalable distributed MongoDB database. The assessment entails running performance tests on a distributed MongoDB database environment, and on a standalone MongoDB database. Both environments are configured in a similar query-router to database server set-up. National data, from Data.gov, on healthcare suppliers and Medicare reimbursements was used for the assessment. FutureSystems’ infrastructure as a service environment was employed for provisioning the necessary server virtual machines (VMs). A GitHub repository with instructions and the code referenced in this report <sup>1</sup>[is accessible here](../). 
 ##Motivation##
 The assessment had two goals:
 
